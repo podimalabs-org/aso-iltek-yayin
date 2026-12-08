@@ -31,6 +31,11 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://podimalabs-org.github.io/aso-iltek-yayin/cerez/</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://podimalabs-org.github.io/aso-iltek-yayin/province/TR01/</loc>
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
